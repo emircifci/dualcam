@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DualCam - Gizlilik Politikası</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #8a2be2;
+            --bg: #050505;
+            --text: #ffffff;
+            --glass: rgba(255, 255, 255, 0.05);
+            --glass-border: rgba(255, 255, 255, 0.1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Outfit', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+        }
+
+        header {
+            margin-bottom: 4rem;
+            text-align: center;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .logo-container img {
+            width: 40px;
+            height: 40px;
+            border-radius: 10px;
+        }
+
+        .logo-text {
+            font-size: 1.2rem;
+            font-weight: 800;
+            text-decoration: none;
+            color: white;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            background: linear-gradient(135deg, #fff 0%, var(--primary) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .content {
+            background: var(--glass);
+            border: 1px solid var(--glass-border);
+            padding: 3rem;
+            border-radius: 24px;
+            backdrop-filter: blur(10px);
+        }
+
+        h2 {
+            margin: 2rem 0 1rem;
+            color: var(--primary);
+            font-size: 1.5rem;
+        }
+
+        p {
+            color: rgba(255, 255, 255, 0.7);
+            margin-bottom: 1.5rem;
+        }
+
+        ul {
+            margin-bottom: 1.5rem;
+            padding-left: 1.5rem;
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+        }
+
+        footer {
+            margin-top: 4rem;
+            text-align: center;
+            color: rgba(255, 255, 255, 0.3);
+            font-size: 0.8rem;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 2rem;
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <a href="index.html" class="logo-container">
+                <img src="assets/logo.png" alt="DualCam Logo">
+                <span class="logo-text">DualCam</span>
+            </a>
+            <h1>Gizlilik Politikası</h1>
+        </header>
+
+        <div class="content">
+            <p>Son güncelleme: 7 Mayıs 2026</p>
+            
+            <h2>1. Veri Toplama</h2>
+            <p>DualCam, kullanıcı gizliliğine son derece önem verir. Uygulamamız, fotoğraflarınızı veya videolarınızı sunucularımıza yüklemez. Tüm işlemler cihazınızda gerçekleşir.</p>
+            
+            <h2>2. Kamera Erişimi</h2>
+            <p>Uygulamanın temel işlevini yerine getirebilmesi için ön ve arka kamera erişimine ihtiyacı vardır. Bu veriler yalnızca çekim sırasında kullanılır ve harici olarak paylaşılmaz.</p>
+            
+            <h2>3. Fotoğraf Kütüphanesi</h2>
+            <p>Çektiğiniz içerikleri kaydetmek için fotoğraf kütüphanenize erişim izni istenir. DualCam, yalnızca sizin onayladığınız içerikleri kaydeder.</p>
+            
+            <h2>4. Üçüncü Taraf Hizmetler</h2>
+            <p>Uygulamamızda Google AdMob reklamları ve standart Apple analiz araçları kullanılabilir. Bu hizmetler kendi gizlilik politikalarına tabidir.</p>
+            
+            <h2>5. İletişim</h2>
+            <p>Gizlilik politikamızla ilgili sorularınız için bizimle iletişime geçebilirsiniz.</p>
+            
+            <a href="index.html" class="back-link">&larr; Ana Sayfaya Dön</a>
+        </div>
+
+        <footer>
+            &copy; 2026 DualCam. Tüm hakları saklıdır.
+        </footer>
+    </div>
+</body>
+</html>
